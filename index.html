@@ -1,0 +1,1113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+⚔️ AI Learning Battle Arena
+</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+min-height:100vh;
+background:
+linear-gradient(
+135deg,
+#0f172a,
+#1e293b,
+#312e81
+);
+color:white;
+padding:20px;
+}
+
+.container{
+max-width:1300px;
+margin:auto;
+}
+
+.header{
+text-align:center;
+margin-bottom:30px;
+}
+
+.header h1{
+font-size:2.7rem;
+margin-bottom:10px;
+}
+
+.header p{
+color:#cbd5e1;
+}
+
+.glass{
+background:
+rgba(255,255,255,0.08);
+backdrop-filter:blur(12px);
+border:1px solid
+rgba(255,255,255,0.15);
+border-radius:20px;
+padding:20px;
+}
+
+.battle-section{
+
+display:grid;
+
+grid-template-columns:
+1fr
+120px
+1fr;
+
+gap:20px;
+
+align-items:center;
+
+margin-bottom:30px;
+}
+
+.player{
+
+padding:20px;
+
+border-radius:20px;
+
+text-align:center;
+}
+
+.player h2{
+
+margin-bottom:15px;
+
+color:#38bdf8;
+}
+
+select{
+
+width:100%;
+
+padding:12px;
+
+border:none;
+
+border-radius:10px;
+
+font-size:15px;
+}
+
+.vs{
+
+font-size:4rem;
+
+font-weight:bold;
+
+text-align:center;
+
+color:#facc15;
+}
+
+.btn-area{
+
+text-align:center;
+
+margin-bottom:25px;
+}
+
+.compareBtn{
+
+padding:15px 30px;
+
+border:none;
+
+border-radius:12px;
+
+font-size:17px;
+
+font-weight:bold;
+
+cursor:pointer;
+
+background:#22c55e;
+
+color:white;
+}
+
+.compareBtn:hover{
+
+transform:scale(1.03);
+}
+
+.result-section{
+
+display:none;
+}
+
+.winner-banner{
+
+text-align:center;
+
+padding:20px;
+
+margin-bottom:25px;
+
+font-size:1.6rem;
+
+font-weight:bold;
+
+border-radius:15px;
+
+background:
+linear-gradient(
+90deg,
+#facc15,
+#f97316
+);
+
+color:black;
+}
+
+.score-grid{
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(200px,1fr));
+
+gap:20px;
+
+margin-bottom:25px;
+}
+
+.score-card{
+
+text-align:center;
+
+padding:20px;
+
+border-radius:15px;
+}
+
+.score-card h3{
+
+margin-bottom:10px;
+}
+
+.score-card p{
+
+font-size:1.5rem;
+
+font-weight:bold;
+}
+
+.table-container{
+
+overflow-x:auto;
+}
+
+table{
+
+width:100%;
+
+border-collapse:collapse;
+}
+
+th,
+td{
+
+padding:14px;
+
+text-align:center;
+
+border-bottom:
+1px solid
+rgba(255,255,255,0.2);
+}
+
+th{
+
+background:
+rgba(255,255,255,0.1);
+}
+
+.recommendation{
+
+margin-top:25px;
+
+line-height:1.8;
+}
+
+.action-buttons{
+
+display:flex;
+
+gap:15px;
+
+flex-wrap:wrap;
+
+margin-top:20px;
+}
+
+.copyBtn{
+
+background:#0ea5e9;
+
+color:white;
+
+padding:12px 20px;
+
+border:none;
+
+border-radius:10px;
+
+cursor:pointer;
+}
+
+.downloadBtn{
+
+background:#f59e0b;
+
+color:black;
+
+padding:12px 20px;
+
+border:none;
+
+border-radius:10px;
+
+cursor:pointer;
+}
+
+.resetBtn{
+
+background:#ef4444;
+
+color:white;
+
+padding:12px 20px;
+
+border:none;
+
+border-radius:10px;
+
+cursor:pointer;
+}
+
+.footer{
+
+text-align:center;
+
+margin-top:30px;
+
+color:#cbd5e1;
+}
+
+@media(max-width:900px){
+
+.battle-section{
+
+grid-template-columns:1fr;
+}
+
+.vs{
+
+font-size:3rem;
+}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+
+<h1>
+⚔️ AI Learning Battle Arena
+</h1>
+
+<p>
+Compare Career Paths & Discover The Winner
+</p>
+
+</div>
+
+<div class="glass">
+
+<div class="battle-section">
+
+<div class="glass player">
+
+<h2>
+Player 1
+</h2>
+
+<select id="career1">
+
+<option value="">
+Select Career
+</option>
+
+<option>
+Data Scientist
+</option>
+
+<option>
+AI Engineer
+</option>
+
+<option>
+Full Stack Developer
+</option>
+
+<option>
+Cyber Security Analyst
+</option>
+
+<option>
+Cloud Engineer
+</option>
+
+<option>
+Data Analyst
+</option>
+
+</select>
+
+</div>
+
+<div class="vs">
+
+⚔️
+
+</div>
+
+<div class="glass player">
+
+<h2>
+Player 2
+</h2>
+
+<select id="career2">
+
+<option value="">
+Select Career
+</option>
+
+<option>
+Data Scientist
+</option>
+
+<option>
+AI Engineer
+</option>
+
+<option>
+Full Stack Developer
+</option>
+
+<option>
+Cyber Security Analyst
+</option>
+
+<option>
+Cloud Engineer
+</option>
+
+<option>
+Data Analyst
+</option>
+
+</select>
+
+</div>
+
+</div>
+
+<div class="btn-area">
+
+<button
+class="compareBtn"
+onclick="startBattle()">
+
+Start Battle
+
+</button>
+
+</div>
+
+<div
+id="resultSection"
+class="result-section">
+
+<div
+id="winnerBanner"
+class="winner-banner">
+
+Winner Appears Here
+
+</div>
+
+<div class="score-grid">
+
+<div class="glass score-card">
+
+<h3>
+💰 Salary
+</h3>
+
+<p id="salaryWinner">
+-
+</p>
+
+</div>
+
+<div class="glass score-card">
+
+<h3>
+📈 Demand
+</h3>
+
+<p id="demandWinner">
+-
+</p>
+
+</div>
+
+<div class="glass score-card">
+
+<h3>
+📚 Learning
+</h3>
+
+<p id="learningWinner">
+-
+</p>
+
+</div>
+
+<div class="glass score-card">
+
+<h3>
+🚀 Startup
+</h3>
+
+<p id="startupWinner">
+-
+</p>
+
+</div>
+
+</div>
+
+<div class="glass table-container">
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>
+Criteria
+</th>
+
+<th id="career1Name">
+Career 1
+</th>
+
+<th id="career2Name">
+Career 2
+</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>
+Salary Potential
+</td>
+
+<td id="c1Salary">
+-
+</td>
+
+<td id="c2Salary">
+-
+</td>
+
+</tr>
+
+<tr>
+
+<td>
+Market Demand
+</td>
+
+<td id="c1Demand">
+-
+</td>
+
+<td id="c2Demand">
+-
+</td>
+
+</tr>
+
+<tr>
+
+<td>
+Learning Difficulty
+</td>
+
+<td id="c1Difficulty">
+-
+</td>
+
+<td id="c2Difficulty">
+-
+</td>
+
+</tr>
+
+<tr>
+
+<td>
+Freelancing Potential
+</td>
+
+<td id="c1Freelance">
+-
+</td>
+
+<td id="c2Freelance">
+-
+</td>
+
+</tr>
+
+<tr>
+
+<td>
+Remote Opportunities
+</td>
+
+<td id="c1Remote">
+-
+</td>
+
+<td id="c2Remote">
+-
+</td>
+
+</tr>
+
+<tr>
+
+<td>
+Startup Potential
+</td>
+
+<td id="c1Startup">
+-
+</td>
+
+<td id="c2Startup">
+-
+</td>
+
+</tr>
+
+<tr>
+<td>Learning Time</td>
+<td id="c1LearningTime">-</td>
+<td id="c2LearningTime">-</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+<div
+id="recommendation"
+class="glass recommendation">
+
+Recommendation appears here...
+
+</div>
+
+<div class="action-buttons">
+
+<button
+class="copyBtn"
+onclick="copyResult()">
+
+Copy Result
+
+</button>
+
+<button
+class="downloadBtn"
+onclick="downloadReport()">
+
+Download Report
+
+</button>
+
+<button
+class="resetBtn"
+onclick="resetBattle()">
+
+Reset
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="footer">
+
+🚀 Day 13 of 30 Days 30 AI Websites Challenge
+
+</div>
+
+<!-- PART-2 JavaScript starts below -->
+<script>
+
+    const careers={
+
+"Data Scientist":{
+salary:9,
+demand:9,
+difficulty:8,
+freelance:7,
+remote:9,
+startup:8,
+learningTime:"8 Months"
+},
+
+"AI Engineer":{
+salary:10,
+demand:10,
+difficulty:9,
+freelance:7,
+remote:9,
+startup:9,
+learningTime:"10 Months"
+},
+
+"Full Stack Developer":{
+salary:8,
+demand:10,
+difficulty:7,
+freelance:10,
+remote:9,
+startup:10,
+learningTime:"6 Months"
+},
+
+"Cyber Security Analyst":{
+salary:9,
+demand:9,
+difficulty:8,
+freelance:6,
+remote:8,
+startup:7,
+learningTime:"8 Months"
+},
+
+"Cloud Engineer":{
+salary:9,
+demand:9,
+difficulty:8,
+freelance:7,
+remote:9,
+startup:8,
+learningTime:"7 Months"
+},
+
+"Data Analyst":{
+salary:7,
+demand:8,
+difficulty:5,
+freelance:7,
+remote:8,
+startup:6,
+learningTime:"4 Months"
+}
+
+};
+
+function startBattle(){
+
+let career1=
+document.getElementById("career1").value;
+
+let career2=
+document.getElementById("career2").value;
+
+if(
+career1===""||
+career2===""){
+alert("Please select both careers.");
+return;
+}
+
+if(career1===career2){
+alert("Please select two different careers.");
+return;
+}
+
+let c1=careers[career1];
+let c2=careers[career2];
+
+document.getElementById("resultSection")
+.style.display="block";
+
+document.getElementById("career1Name")
+.innerText=career1;
+
+document.getElementById("career2Name")
+.innerText=career2;
+
+/* TABLE VALUES */
+
+document.getElementById("c1Salary").innerText=c1.salary+"/10";
+document.getElementById("c2Salary").innerText=c2.salary+"/10";
+
+document.getElementById("c1Demand").innerText=c1.demand+"/10";
+document.getElementById("c2Demand").innerText=c2.demand+"/10";
+
+document.getElementById("c1Difficulty").innerText=c1.difficulty+"/10";
+document.getElementById("c2Difficulty").innerText=c2.difficulty+"/10";
+
+document.getElementById("c1Freelance").innerText=c1.freelance+"/10";
+document.getElementById("c2Freelance").innerText=c2.freelance+"/10";
+
+document.getElementById("c1Remote").innerText=c1.remote+"/10";
+document.getElementById("c2Remote").innerText=c2.remote+"/10";
+
+document.getElementById("c1Startup").innerText=c1.startup+"/10";
+document.getElementById("c2Startup").innerText=c2.startup+"/10";
+
+/* CATEGORY WINNERS */
+
+document.getElementById("salaryWinner")
+.innerText=
+findWinner(
+career1,
+career2,
+c1.salary,
+c2.salary
+);
+
+document.getElementById("demandWinner")
+.innerText=
+findWinner(
+career1,
+career2,
+c1.demand,
+c2.demand
+);
+
+document.getElementById("learningWinner")
+.innerText=
+findLearningWinner(
+career1,
+career2,
+c1.difficulty,
+c2.difficulty
+);
+
+document.getElementById("startupWinner")
+.innerText=
+findWinner(
+career1,
+career2,
+c1.startup,
+c2.startup
+);
+
+document.getElementById("c1LearningTime").innerText =
+c1.learningTime;
+
+document.getElementById("c2LearningTime").innerText =
+c2.learningTime;
+
+/* TOTAL SCORE */
+
+let score1=
+(c1.salary*2)+
+(c1.demand*2)+
+(c1.freelance)+
+(c1.remote)+
+(c1.startup)-
+(c1.difficulty);
+
+let score2=
+(c2.salary*2)+
+(c2.demand*2)+
+(c2.freelance)+
+(c2.remote)+
+(c2.startup)-
+(c2.difficulty);
+
+let winner="";
+let recommendation="";
+let reason="";
+
+if(score1>score2){
+
+winner=
+"🏆 Winner: "+career1+
+" (Score: "+score1+")";
+
+reason =
+career1 +
+" wins because it offers stronger salary potential, market demand, remote opportunities, and long-term career growth.";
+
+recommendation =
+getCareerRecommendation(career1);
+
+}
+
+else if(score2>score1){
+
+winner=
+"🏆 Winner: "+career2+
+" (Score: "+score2+")";
+
+reason =
+career2 +
+" wins because it offers stronger salary potential, market demand, remote opportunities, and long-term career growth.";
+
+recommendation =
+getCareerRecommendation(career2);
+
+}
+
+else{
+
+winner=
+"🤝 It's a Tie";
+
+reason=
+"Both careers provide similar overall opportunities and growth potential.";
+
+recommendation=
+"Choose the path that best matches your interests and strengths.";
+
+}
+
+document.getElementById("winnerBanner")
+.innerText=winner;
+
+document.getElementById("recommendation").innerHTML=
+
+`
+<h2>🤖 AI Recommendation</h2>
+
+<br>
+
+<h3>Why This Career Won</h3>
+
+<p>${reason}</p>
+
+<br>
+
+<h3>Career Guidance</h3>
+
+<p>${recommendation}</p>
+
+<br>
+
+<h3>Career 1 Score: ${score1}</h3>
+
+<h3>Career 2 Score: ${score2}</h3>
+
+<br>
+
+<p>
+Always choose a career based on your interests, strengths, and long-term goals rather than salary alone.
+</p>
+`;
+
+
+
+}
+
+/* NORMAL WINNER */
+
+function findWinner(
+career1,
+career2,
+value1,
+value2
+){
+
+if(value1>value2){
+return "🏆 "+career1;
+}
+
+if(value2>value1){
+return "🏆 "+career2;
+}
+
+return "🤝 Tie";
+
+}
+
+/* DIFFICULTY WINNER */
+
+function findLearningWinner(
+career1,
+career2,
+value1,
+value2
+){
+
+if(value1<value2){
+return "🏆 "+career1;
+}
+
+if(value2<value1){
+return "🏆 "+career2;
+}
+
+return "🤝 Tie";
+
+}
+
+/* COPY RESULT */
+
+function copyResult(){
+
+let text=
+document.getElementById("recommendation")
+.innerText;
+
+navigator.clipboard
+.writeText(text);
+
+alert(
+"Result copied successfully!"
+);
+
+}
+
+/* DOWNLOAD REPORT */
+
+function downloadReport(){
+
+let winner=
+document.getElementById("winnerBanner")
+.innerText;
+
+let report=
+winner+"\n\n"+
+document.getElementById(
+"recommendation"
+).innerText;
+
+let blob=
+new Blob(
+[report],
+{
+type:"text/plain"
+}
+);
+
+let a=
+document.createElement("a");
+
+a.href=
+URL.createObjectURL(blob);
+
+a.download=
+"AI_Learning_Battle_Report.txt";
+
+a.click();
+
+}
+
+/* RESET */
+
+function resetBattle(){
+
+document.getElementById("career1")
+.value="";
+
+document.getElementById("career2")
+.value="";
+
+document.getElementById("resultSection")
+.style.display="none";
+
+}
+
+function getCareerRecommendation(career){
+
+switch(career){
+
+case "Data Scientist":
+return "Ideal for learners interested in statistics, machine learning, data analysis, and AI-driven decision making.";
+
+case "AI Engineer":
+return "Ideal for those who enjoy artificial intelligence, deep learning, neural networks, and advanced problem solving.";
+
+case "Full Stack Developer":
+return "Ideal for people who enjoy building complete applications across frontend and backend development.";
+
+case "Cyber Security Analyst":
+return "Ideal for learners interested in digital security, ethical hacking, and protecting systems from cyber threats.";
+
+case "Cloud Engineer":
+return "Ideal for those interested in cloud platforms, scalable infrastructure, and modern deployment systems.";
+
+case "Data Analyst":
+return "Ideal for learners who enjoy working with business data, reporting, dashboards, and insights.";
+
+default:
+return "Choose the career that best matches your interests.";
+
+}
+
+}
+
+/* PAGE LOAD */
+
+window.onload=function(){
+
+document.getElementById("resultSection")
+.style.display="none";
+
+};
+
+</script>
+
+</body>
+</html>
