@@ -16,65 +16,65 @@ https://ai-learning-battel-arena.netlify.app/
 ![AI Recommendation](Screenshots/Screenshot_3.png)
 
 ## ✨ Features
-Career vs Career Battle System
-AI-Powered Career Comparison
-Salary Potential Comparison
-Market Demand Comparison
-Learning Difficulty Analysis
-Freelancing Opportunities Analysis
-Remote Work Opportunities Analysis
-Startup Potential Analysis
-AI Recommendation Engine
-Winner Detection System
-Career Guidance Suggestions
-Copy Result Feature
-Download Report Feature
-Responsive Design
+* Career vs Career Battle System
+* AI-Powered Career Comparison
+* Salary Potential Comparison
+* Market Demand Comparison
+* Learning Difficulty Analysis
+* Freelancing Opportunities Analysis
+* Remote Work Opportunities Analysis
+* Startup Potential Analysis
+* AI Recommendation Engine
+* Winner Detection System
+* Career Guidance Suggestions
+* Copy Result Feature
+* Download Report Feature
+* Responsive Design
 
 ## 🎯 Supported Careers
-Data Scientist
-AI Engineer
-Full Stack Developer
-Cyber Security Analyst
-Cloud Engineer
-Data Analyst
+* Data Scientist
+* AI Engineer
+* Full Stack Developer
+* Cyber Security Analyst
+* Cloud Engineer
+* Data Analyst
 
 ## 🛠 Technologies Used
-HTML
-CSS
-JavaScript
-Built with the help of AI-assisted development tools
+* HTML
+* CSS
+* JavaScript
+* Built with the help of AI-assisted development tools
 
 ## 📋 How It Works
-Select Career Path 1
-Select Career Path 2
-Click Start Battle
-View:
-Salary Comparison
-Demand Comparison
-Learning Comparison
-Startup Comparison
-Overall Winner
-AI Recommendation
-Career Guidance
-Copy or Download the generated report
-📌 Example
-Input
-Career 1: AI Engineer
+* Select Career Path 1
+* Select Career Path 2
+* Click Start Battle
+### View:
+- Salary Comparison
+- Demand Comparison
+- Learning Comparison
+- Startup Comparison
+- Overall Winner
+- AI Recommendation
+- Career Guidance
+- Copy or Download the generated report
 
+## 📌 Example
+### Input
+Career 1: AI Engineer
 Career 2: Data Analyst
-Output
+### Output
 Winner:
 🏆 AI Engineer
 
-Reason:
-Higher salary potential
-Higher market demand
-Better startup opportunities
+### Reason:
+- Higher salary potential
+- Higher market demand
+- Better startup opportunities
 
-Career Guidance:
-Ideal for learners interested in Artificial Intelligence,
-Deep Learning, Neural Networks, and advanced problem solving.
+### Career Guidance:
+- Ideal for learners interested in Artificial Intelligence,
+- Deep Learning, Neural Networks, and advanced problem solving.
 
 ## 🚀 Challenge
 
