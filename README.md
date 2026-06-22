@@ -16,89 +16,89 @@ https://ai-learning-battel-arena.netlify.app/
 ![AI Recommendation](Screenshots/Screenshot_3.png)
 
 ## ✨ Features
-* Career vs Career Battle System
-* AI-Powered Career Comparison
-* Salary Potential Comparison
-* Market Demand Comparison
-* Learning Difficulty Analysis
-* Freelancing Opportunities Analysis
-* Remote Work Opportunities Analysis
-* Startup Potential Analysis
-* AI Recommendation Engine
-* Winner Detection System
-* Career Guidance Suggestions
-* Copy Result Feature
-* Download Report Feature
-* Responsive Design
+* Career vs Career Battle System  
+* AI-Powered Career Comparison  
+* Salary Potential Comparison  
+* Market Demand Comparison  
+* Learning Difficulty Analysis  
+* Freelancing Opportunities Analysis  
+* Remote Work Opportunities Analysis  
+* Startup Potential Analysis  
+* AI Recommendation Engine  
+* Winner Detection System  
+* Career Guidance Suggestions  
+* Copy Result Feature  
+* Download Report Feature  
+* Responsive Design  
 
 ## 🎯 Supported Careers
-* Data Scientist
-* AI Engineer
-* Full Stack Developer
-* Cyber Security Analyst
-* Cloud Engineer
-* Data Analyst
+* Data Scientist  
+* AI Engineer  
+* Full Stack Developer  
+* Cyber Security Analyst  
+* Cloud Engineer  
+* Data Analyst  
 
 ## 🛠 Technologies Used
-* HTML
-* CSS
-* JavaScript
-* Built with the help of AI-assisted development tools
+* HTML  
+* CSS  
+* JavaScript  
+* Built with the help of AI-assisted development tools  
 
 ## 📋 How It Works
-* Select Career Path 1
-* Select Career Path 2
-* Click Start Battle
+* Select Career Path 1  
+* Select Career Path 2  
+* Click Start Battle  
 ### View:
-- Salary Comparison
-- Demand Comparison
-- Learning Comparison
-- Startup Comparison
-- Overall Winner
-- AI Recommendation
-- Career Guidance
-- Copy or Download the generated report
+- Salary Comparison  
+- Demand Comparison  
+- Learning Comparison  
+- Startup Comparison  
+- Overall Winner  
+- AI Recommendation  
+- Career Guidance  
+- Copy or Download the generated report  
 
 ## 📌 Example
 ### Input
-Career 1: AI Engineer
-Career 2: Data Analyst
+Career 1: AI Engineer  
+Career 2: Data Analyst  
 ### Output
-Winner:
-🏆 AI Engineer
+Winner:  
+🏆 AI Engineer  
 
 ### Reason:
-- Higher salary potential
-- Higher market demand
-- Better startup opportunities
+- Higher salary potential  
+- Higher market demand  
+- Better startup opportunities  
 
 ### Career Guidance:
-- Ideal for learners interested in Artificial Intelligence,
-- Deep Learning, Neural Networks, and advanced problem solving.
+- Ideal for learners interested in Artificial Intelligence,  
+- Deep Learning, Neural Networks, and advanced problem solving.  
 
 ## 🚀 Challenge
 
-This project is part of my 30 Days 30 AI Websites Challenge where I build and publish one AI-assisted website every day.
+This project is part of my 30 Days 30 AI Websites Challenge where I build and publish one AI-assisted website every day.  
 
-## 📈 Progress
-Day 1 ✅ AI Resume Analyzer
-Day 2 ✅ AI Career Roadmap Generator
-Day 3 ✅ AI Project Idea Generator
-Day 4 ✅ AI Skill Gap Analyzer
-Day 5 ✅ AI Interview Question Generator
-Day 6 ✅ AI Portfolio Review Analyzer
-Day 7 ✅ AI LinkedIn Post Generator
-Day 8 ✅ AI Salary Predictor
-Day 9 ✅ AI Startup Idea Validator
-Day 10 ✅ AI Study Planner
-Day 11 ✅ AI Tech Stack Recommender Pro
-Day 12 ✅ AI Productivity Dashboard
-Day 13 ✅ AI Learning Battle Arena
+## 📈 Progress  
+Day 1 ✅ AI Resume Analyzer  
+Day 2 ✅ AI Career Roadmap Generator  
+Day 3 ✅ AI Project Idea Generator  
+Day 4 ✅ AI Skill Gap Analyzer  
+Day 5 ✅ AI Interview Question Generator  
+Day 6 ✅ AI Portfolio Review Analyzer  
+Day 7 ✅ AI LinkedIn Post Generator  
+Day 8 ✅ AI Salary Predictor  
+Day 9 ✅ AI Startup Idea Validator  
+Day 10 ✅ AI Study Planner  
+Day 11 ✅ AI Tech Stack Recommender Pro  
+Day 12 ✅ AI Productivity Dashboard  
+Day 13 ✅ AI Learning Battle Arena  
 
-## 👨‍💻 Author
+## 👨‍💻 Author  
 
-Bettam Anand
+Bettam Anand  
 
-B.Tech CSE (Data Science)
+B.Tech CSE (Data Science)  
 
-JNTUH University College of Engineering Palair
+JNTUH University College of Engineering Palair  
