@@ -46,9 +46,9 @@ https://ai-learning-battel-arena.netlify.app/
 * Built with the help of AI-assisted development tools  
 
 ## 📋 How It Works
-* Select Career Path 1  
-* Select Career Path 2  
-* Click Start Battle  
+1. Select Career Path 1  
+2. Select Career Path 2  
+3. Click Start Battle  
 ### View:
 - Salary Comparison  
 - Demand Comparison  
@@ -81,19 +81,19 @@ Winner:
 This project is part of my 30 Days 30 AI Websites Challenge where I build and publish one AI-assisted website every day.  
 
 ## 📈 Progress  
-Day 1 ✅ AI Resume Analyzer  
-Day 2 ✅ AI Career Roadmap Generator  
-Day 3 ✅ AI Project Idea Generator  
-Day 4 ✅ AI Skill Gap Analyzer  
-Day 5 ✅ AI Interview Question Generator  
-Day 6 ✅ AI Portfolio Review Analyzer  
-Day 7 ✅ AI LinkedIn Post Generator  
-Day 8 ✅ AI Salary Predictor  
-Day 9 ✅ AI Startup Idea Validator  
-Day 10 ✅ AI Study Planner  
-Day 11 ✅ AI Tech Stack Recommender Pro  
-Day 12 ✅ AI Productivity Dashboard  
-Day 13 ✅ AI Learning Battle Arena  
+* Day 1 ✅ AI Resume Analyzer  
+* Day 2 ✅ AI Career Roadmap Generator  
+* Day 3 ✅ AI Project Idea Generator  
+* Day 4 ✅ AI Skill Gap Analyzer  
+* Day 5 ✅ AI Interview Question Generator  
+* Day 6 ✅ AI Portfolio Review Analyzer  
+* Day 7 ✅ AI LinkedIn Post Generator  
+* Day 8 ✅ AI Salary Predictor  
+* Day 9 ✅ AI Startup Idea Validator  
+* Day 10 ✅ AI Study Planner  
+* Day 11 ✅ AI Tech Stack Recommender Pro  
+* Day 12 ✅ AI Productivity Dashboard  
+* Day 13 ✅ AI Learning Battle Arena  
 
 ## 👨‍💻 Author  
 
